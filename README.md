@@ -21,6 +21,8 @@ Testing a microservices system the way it runs in production. The system is the
 [Sock Shop](https://github.com/microservices-demo/microservices-demo) demo: **13 containers in Docker Compose**,
 with every service on its own port.
 
+## At a glance
+
 |                        |                                                                                                                                                                                                                                                                                                                                          |
 | ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **System under test**  | Sock Shop (third-party, open source): catalogue, carts, user, orders, payment, shipping, a gateway, MongoDB, MySQL, RabbitMQ                                                                                                                                                                                                             |
