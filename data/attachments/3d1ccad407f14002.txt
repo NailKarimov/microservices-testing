@@ -1,0 +1,7 @@
+POST http://localhost:8087/register
+Query: {}
+Request body: {"username":"qa_mx0wlwfsouvh8i","password":"secret123","email":"qa_mx0wlwfsouvh8i@example.com"}
+Status: 200 (3 ms)
+Content-Type: application/hal+json
+Body:
+{"id":"6b0b4324ee11cb00010101c8"}
