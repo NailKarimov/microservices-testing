@@ -1,6 +1,0 @@
-GET http://localhost:8084/carts/6b0b9855ee11cb0001b53c78/items
-Query: {}
-Status: 200 (13 ms)
-Content-Type: application/json;charset=UTF-8
-Body:
-[{"id":"6b0b98559556af0007e49b39","itemId":"3395a43e-2d88-40de-b95f-e00e1502085b","quantity":1,"unitPrice":18.0}]
