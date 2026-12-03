@@ -1,0 +1,15 @@
+GET http://localhost:8085/orders/search/customerId?custId=6b10df3bee11cb000149fd5c
+Query: {"custId":"6b10df3bee11cb000149fd5c"}
+Status: 200 (9 ms)
+Content-Type: application/json;charset=UTF-8
+Body:
+{
+  "_embedded" : {
+    "customerOrders" : [ ]
+  },
+  "_links" : {
+    "self" : {
+      "href" : "http://localhost:8085/orders/search/customerId?custId=6b10df3bee11cb000149fd5c"
+    }
+  }
+}
