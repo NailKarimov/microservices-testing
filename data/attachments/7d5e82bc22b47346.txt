@@ -1,0 +1,7 @@
+POST http://localhost:8087/register
+Query: {}
+Request body: {"username":"qa_mx8et5quyih80z","password":"secret123","email":"qa_mx8et5quyih80z@example.com"}
+Status: 500 (5 ms)
+Content-Type: text/plain; charset=utf-8
+Body:
+{"error":"Do: E11000 duplicate key error collection: users.customers index: username_1 dup key: { : \"qa_mx8et5quyih80z\" }","status_code":500,"status_text":"Internal Server Error"}
