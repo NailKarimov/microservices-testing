@@ -1,7 +1,0 @@
-POST http://localhost:8084/carts/6b1624ccee11cb0001819ba5/items
-Query: {}
-Request body: {"itemId":"boundary-item","unitPrice":-50}
-Status: 201 (22 ms)
-Content-Type: application/json;charset=UTF-8
-Body:
-{"id":"6b1624ccf99e490007a3e3ac","itemId":"boundary-item","quantity":1,"unitPrice":-50.0}

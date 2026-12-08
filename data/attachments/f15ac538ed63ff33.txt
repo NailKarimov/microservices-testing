@@ -1,5 +1,0 @@
-DELETE http://localhost:8084/carts/6b1624caee11cb0001819b73
-Query: {}
-Status: 202 (31 ms)
-Content-Type: 
-Body:

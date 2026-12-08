@@ -1,6 +1,0 @@
-GET http://localhost:8087/customers/6b1624cdee11cb0001819bcd/cards
-Query: {}
-Status: 200 (2 ms)
-Content-Type: application/hal+json
-Body:
-{"_embedded":{"card":[{"longNum":"4111111111111111","expires":"12/30","ccv":"123","id":"6b1624cdee11cb0001819bcf","_links":{"card":{"href":"http://user/cards/6b1624cdee11cb0001819bcf"},"self":{"href":"http://user/cards/6b1624cdee11cb0001819bcf"}}}]}}
