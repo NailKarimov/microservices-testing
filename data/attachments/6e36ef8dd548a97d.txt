@@ -1,0 +1,7 @@
+POST http://localhost:8085/orders
+Query: {}
+Request body: {"customer":"http://user/customers/6b1cbc14ee11cb0001a086d2","address":"http://user/addresses/6b1cbc14ee11cb0001a086d3","card":"http://user/cards/6b1cbc14ee11cb0001a086d4","items":"http://carts/carts/6b1cbc14ee11cb0001a086d2/items"}
+Status: 500 (5018 ms)
+Content-Type: application/json;charset=UTF-8
+Body:
+{"timestamp":1797045273563,"status":500,"error":"Internal Server Error","exception":"java.lang.IllegalStateException","message":"Unable to create order due to timeout from one of the services.","path":"/orders"}
