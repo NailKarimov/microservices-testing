@@ -2,6 +2,18 @@
  {
   "script": "catalogue-browse",
   "profile": "load",
+  "testid": "catalogue-browse-load-2026-12-14-04-18-13",
+  "from": 1797221893999,
+  "to": 1797222032012,
+  "requests": 9012,
+  "rps": 66.51680914148785,
+  "p95": 1.01020425,
+  "failed": 0,
+  "report": "catalogue-browse-load-2026-12-14-04-18-13.k6.html"
+ },
+ {
+  "script": "catalogue-browse",
+  "profile": "load",
   "testid": "catalogue-browse-load-2026-12-07-04-15-56",
   "from": 1796616956981,
   "to": 1796617098082,
