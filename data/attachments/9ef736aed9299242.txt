@@ -1,0 +1,6 @@
+GET http://localhost:8087/login
+Query: {}
+Status: 200 (7 ms)
+Content-Type: application/hal+json
+Body:
+{"user":{"firstName":"","lastName":"","username":"qa_mxo4prwmhtxhn0","id":"6b20b0d8ee11cb0001d9bdc1","_links":{"addresses":{"href":"http://user/customers/6b20b0d8ee11cb0001d9bdc1/addresses"},"cards":{"href":"http://user/customers/6b20b0d8ee11cb0001d9bdc1/cards"},"customer":{"href":"http://user/customers/6b20b0d8ee11cb0001d9bdc1"},"self":{"href":"http://user/customers/6b20b0d8ee11cb0001d9bdc1"}}}}

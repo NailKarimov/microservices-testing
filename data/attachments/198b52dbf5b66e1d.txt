@@ -1,0 +1,6 @@
+GET http://localhost:8084/carts/6b20b0d5ee11cb0001d9bd74/items
+Query: {}
+Status: 200 (8 ms)
+Content-Type: application/json;charset=UTF-8
+Body:
+[]
