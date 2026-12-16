@@ -1,6 +1,0 @@
-GET http://localhost:8087/customers/6b20b0d8ee11cb0001d9bdbe/addresses
-Query: {}
-Status: 200 (4 ms)
-Content-Type: application/hal+json
-Body:
-{"_embedded":{"address":[{"street":"Brivibas","number":"1","country":"Latvia","city":"Riga","postcode":"LV-1010","id":"6b20b0d8ee11cb0001d9bdbf","_links":{"address":{"href":"http://user/addresses/6b20b0d8ee11cb0001d9bdbf"},"self":{"href":"http://user/addresses/6b20b0d8ee11cb0001d9bdbf"}}}]}}

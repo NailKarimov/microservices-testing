@@ -1,0 +1,6 @@
+GET http://localhost:8087/login
+Query: {}
+Status: 200 (3 ms)
+Content-Type: application/hal+json
+Body:
+{"user":{"firstName":"","lastName":"","username":"qa_gw_mxpk0qye5zrv","id":"6b220174ee11cb000161aac2","_links":{"addresses":{"href":"http://user/customers/6b220174ee11cb000161aac2/addresses"},"cards":{"href":"http://user/customers/6b220174ee11cb000161aac2/cards"},"customer":{"href":"http://user/customers/6b220174ee11cb000161aac2"},"self":{"href":"http://user/customers/6b220174ee11cb000161aac2"}}}}
