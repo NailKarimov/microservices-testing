@@ -1,7 +1,0 @@
-POST http://localhost:8084/carts/6b2352ebee11cb00011cd70a/items
-Query: {}
-Request body: {"itemId":"does-not-exist","unitPrice":5}
-Status: 201 (21 ms)
-Content-Type: application/json;charset=UTF-8
-Body:
-{"id":"6b2352eb4c77c00007d3062e","itemId":"does-not-exist","quantity":1,"unitPrice":5.0}

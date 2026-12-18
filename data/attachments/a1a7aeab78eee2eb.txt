@@ -1,0 +1,6 @@
+GET http://localhost:8084/carts/6b24a493ee11cb000106d9ce/items
+Query: {}
+Status: 200 (27 ms)
+Content-Type: application/json;charset=UTF-8
+Body:
+[{"id":"6b24a493b40b810007934b1e","itemId":"03fef6ac-1896-4ce8-bd69-b798f85c6e0b","quantity":2,"unitPrice":99.99}]
