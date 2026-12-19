@@ -1,6 +1,0 @@
-GET http://localhost:8084/carts/6b24a494ee11cb000106d9dd/items
-Query: {}
-Status: 200 (20 ms)
-Content-Type: application/json;charset=UTF-8
-Body:
-[]
