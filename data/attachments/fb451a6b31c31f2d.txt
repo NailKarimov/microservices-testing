@@ -1,0 +1,7 @@
+POST http://localhost:8087/addresses
+Query: {}
+Request body: {"userID":"6b289957ee11cb00018d61f7","street":"Brivibas","number":"1","country":"Latvia","city":"Riga","postcode":"LV-1010"}
+Status: 200 (2 ms)
+Content-Type: application/hal+json
+Body:
+{"id":"6b289957ee11cb00018d61f8"}
