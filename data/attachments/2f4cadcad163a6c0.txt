@@ -1,7 +1,0 @@
-POST http://localhost:8085/orders
-Query: {}
-Request body: {"customer":"http://user/customers/6b29ea91ee11cb000126a8eb","address":"http://user/addresses/6b29ea91ee11cb000126a8ec","card":"http://user/cards/6b29ea91ee11cb000126a8ed","items":"http://carts/carts/6b29ea91ee11cb000126a8eb/items"}
-Status: 500 (42 ms)
-Content-Type: application/json;charset=UTF-8
-Body:
-{"timestamp":1797909137851,"status":500,"error":"Internal Server Error","exception":"java.lang.IllegalStateException","message":"Unable to create order due to unspecified IO error.","path":"/orders"}
