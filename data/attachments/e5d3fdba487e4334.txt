@@ -1,7 +1,0 @@
-POST http://localhost:8085/orders
-Query: {}
-Request body: {"customer":"http://user/customers/6b2ddf13ee11cb0001423fe1","address":"http://user/addresses/6b2ddf13ee11cb0001423fe4","card":"http://user/cards/6b2ddf13ee11cb0001423fe6","items":"http://carts/carts/6b2ddf13ee11cb0001423fe1/items"}
-Status: 406 (44 ms)
-Content-Type: application/json;charset=UTF-8
-Body:
-{"timestamp":1798168339533,"status":406,"error":"Not Acceptable","exception":"works.weave.socks.orders.controllers.OrdersController$PaymentDeclinedException","message":"Payment declined: amount exceeds 100.00","path":"/orders"}
