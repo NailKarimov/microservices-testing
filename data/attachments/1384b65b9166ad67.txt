@@ -1,0 +1,44 @@
+POST http://localhost:8085/orders
+Query: {}
+Request body: {"customer":"http://user/customers/6b31d415ee11cb000144e665","address":"http://user/addresses/6b31d415ee11cb000144e666","card":"http://user/cards/6b31d415ee11cb000144e667","items":"http://carts/carts/6b31d415ee11cb000144e665/items"}
+Status: 201 (87 ms)
+Content-Type: application/json;charset=UTF-8
+Body:
+{
+  "id" : "6b31d41508191900074e03fc",
+  "customerId" : "6b31d415ee11cb000144e665",
+  "customer" : {
+    "id" : null,
+    "firstName" : "",
+    "lastName" : "",
+    "username" : "qa_my6peejrgpa0n4",
+    "addresses" : [ ],
+    "cards" : [ ]
+  },
+  "address" : {
+    "id" : null,
+    "number" : "1",
+    "street" : "Brivibas",
+    "city" : "Riga",
+    "postcode" : "LV-1010",
+    "country" : "Latvia"
+  },
+  "card" : {
+    "id" : null,
+    "longNum" : "4111111111111111",
+    "expires" : "12/30",
+    "ccv" : "123"
+  },
+  "items" : [ {
+    "id" : "6b31d415fe9e5c0007d177ab",
+    "itemId" : "a0a4f044-b040-410d-8ead-4de0446aec7e",
+    "quantity" : 1,
+    "unitPrice" : 7.99
+  } ],
+  "shipment" : {
+    "id" : "ff8eec4c-20f4-4dbc-a0ca-7a2c50f59ce2",
+    "name" : "6b31d415ee11cb000144e665"
+  },
+  "date" : "2026-12-28T03:14:29.342+0000",
+  "total" : 12.98
+}

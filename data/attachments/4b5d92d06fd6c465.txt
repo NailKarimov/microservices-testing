@@ -1,6 +1,0 @@
-GET http://localhost:8083/health
-Query: {}
-Status: 200 (7 ms)
-Content-Type: application/json; charset=utf-8
-Body:
-{"health":[{"service":"catalogue","status":"OK","time":"2026-12-27 03:12:08.073346095 +0000 UTC"},{"service":"catalogue-db","status":"OK","time":"2026-12-27 03:12:08.073378655 +0000 UTC"}]}
