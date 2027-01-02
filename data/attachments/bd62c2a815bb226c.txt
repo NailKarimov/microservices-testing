@@ -1,7 +1,0 @@
-POST http://localhost:8084/carts/6b3719c1ee11cb00011b9409/items
-Query: {}
-Request body: {"itemId":"a0a4f044-b040-410d-8ead-4de0446aec7e","unitPrice":7.99}
-Status: 201 (16 ms)
-Content-Type: application/json;charset=UTF-8
-Body:
-{"id":"6b3719c1339b02000719a434","itemId":"a0a4f044-b040-410d-8ead-4de0446aec7e","quantity":1,"unitPrice":7.99}
